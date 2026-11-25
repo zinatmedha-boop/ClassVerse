@@ -1,18 +1,30 @@
 
 
-\# ClassVerse — Research Methodology
+\# ClassVerse Methodology
 
 
 
-\## 1. Research Approach
+\## 1. Research Design
 
 
 
-This project follows an experimental approach. It uses role-based LLM agents to generate simulated conversations between university students in Romanized Bangla-English.
+ClassVerse uses a small-scale, controlled experimental design. Four LLM-powered student personas generate bounded conversations in Romanized Bangla-English. Conventional NLP components then analyze the generated messages. Human annotations provide reference labels for evaluating the analysis outputs.
 
 
 
-The generated conversations will be analyzed using NLP methods.
+The project separates three functions:
+
+
+
+1\. \*\*Conversation Generation:\*\* LLM agents generate student dialogue.
+
+2\. \*\*Message Analysis:\*\* Conventional NLP methods analyze the dialogue.
+
+3\. \*\*Evaluation:\*\* Human annotators label selected messages and compare those labels with automated predictions.
+
+
+
+The analysis components are software modules, not additional LLM-powered conversational agents.
 
 
 
@@ -20,91 +32,93 @@ The generated conversations will be analyzed using NLP methods.
 
 
 
-Four AI student agents will participate in a conversation:
+The user selects a topic, for example exam stress, assignments, friendships, campus life, or student events.
 
 
 
-\- Rafi: Studious and academically focused.
-
-\- Mira: Social and supportive.
-
-\- Sami: Humorous and casual.
-
-\- Nila: Creative and solution-oriented.
+Four student personas take turns in a fixed order:
 
 
 
-Each agent will receive:
+\- Rafi — studious and practical.
 
-\- A defined personality and role.
+\- Mira — friendly and supportive.
 
-\- A shared conversation topic.
+\- Sami — humorous and casual.
 
-\- The preceding conversation history.
-
-\- Instructions for natural Romanized Bangla-English communication.
+\- Nila — creative and solution-oriented.
 
 
 
-The initial implementation will use sequential turn-taking with a fixed number of rounds.
+Each agent receives the selected topic, its persona instructions, the language instructions, and the conversation history available before its turn.
 
 
 
-\## 3. NLP Analysis
+The initial prototype uses two rounds (eight messages), with the option to vary the number of rounds in later experiments.
 
 
 
-Three analysis tasks will be investigated.
+The target output is natural, informal Romanized Bangla-English. Bangla is written using the Roman alphabet, and the agents should mix Bangla and English naturally rather than mechanically translating sentences.
 
 
 
-\### 3.1 Sentiment Analysis
+Generated messages and metadata are stored as structured JSON.
 
 
 
-Messages will be classified into:
-
-\- Positive
-
-\- Negative
-
-\- Neutral
-
-\- Mixed
+\## 3. NLP Analysis Components
 
 
 
-\### 3.2 Topic Relevance
+The prototype contains four supporting analysis components:
 
 
 
-Messages will be assessed according to whether they are relevant or irrelevant to the selected topic.
+\- \*\*Language Analyst:\*\* Identifies whether a message appears Bangla, English, or mixed. This supports characterization of the data and is not one of the three primary research tasks in the initial evaluation.
 
 
 
-\### 3.3 Repetition Detection
+\- \*\*Sentiment Analyst:\*\* Assigns a sentiment label (positive, negative, neutral, or mixed, subject to the final annotation guideline) using conventional NLP methods.
 
 
 
-Messages will be examined for:
-
-\- Exact repetition.
-
-\- Semantic repetition.
-
-\- No repetition.
+\- \*\*Topic Analyst:\*\* Predicts whether a message is relevant to the user-selected topic. Topic and keyword extraction may be used as supporting evidence, but keyword overlap alone should not be treated as proof of relevance.
 
 
 
-\## 4. Human Evaluation
+\- \*\*Repetition Analyst:\*\* Detects exact repetition and semantic similarity between a message and earlier messages in the same conversation.
 
 
 
-A sample of generated messages will be manually annotated by the researchers.
+A Python-based Decision component combines and formats the outputs for the dashboard. It does not need to be an LLM agent and should not invent a label unsupported by the underlying analysis.
 
 
 
-Automated predictions will be compared against the agreed human annotations.
+\## 4. Human Annotation
+
+
+
+A sample of generated messages will be independently annotated by both group members.
+
+
+
+The annotation guide will define:
+
+
+
+\- Sentiment categories and how to handle mixed or context-dependent sentiment.
+
+\- Topic relevance as relevant or irrelevant to the selected topic.
+
+\- Repetition as none, exact repetition, or semantic repetition, with the comparison context specified.
+
+
+
+Annotators should label messages using the available conversation context, not just isolated keywords.
+
+
+
+Disagreements will be reviewed and resolved through discussion to create an adjudicated reference set. Where appropriate, inter-annotator agreement will be reported before adjudication.
 
 
 
@@ -112,53 +126,79 @@ Automated predictions will be compared against the agreed human annotations.
 
 
 
-Depending on the analysis task, evaluation will include:
-
-\- Precision
-
-\- Recall
-
-\- F1-score
-
-\- Confusion matrices
-
-\- Inter-annotator agreement
+Automated predictions will be compared with the adjudicated human labels.
 
 
 
-\## 6. Reproducibility
+The evaluation will report:
 
 
 
-The system will record:
+\- Precision, recall, and F1-score per class.
 
-\- Model identifier.
+\- Macro-F1 where class imbalance is relevant.
 
-\- Prompt version.
-
-\- Conversation topic.
-
-\- Language configuration.
-
-\- Agent configuration.
-
-\- Generation settings.
-
-\- Conversation history.
-
-\- Analysis results.
+\- Confusion matrices to inspect common errors.
 
 
 
-\## 7. Scope Limitations
+Accuracy may be included but should not be the only metric.
 
 
 
-The initial study focuses on generated Romanized Bangla-English conversations.
+For repetition detection, the unit of evaluation must be clearly defined. For example, whether a message contains any repetition relative to earlier messages, and whether that repetition is exact or semantic.
 
 
 
-The findings will not automatically generalize to all Bangla speakers, naturally occurring conversations, or other code-mixed language settings.
+Avoid treating every pairwise comparison as an independent message-level example unless the evaluation design explicitly accounts for that.
+
+
+
+\## 6. Data Management and Reproducibility
+
+
+
+Each conversation record should preserve:
+
+
+
+\- Conversation and experiment identifiers.
+
+\- Topic, language condition, script, and generation configuration.
+
+\- Model provider, model identifier, prompt version, and generation timestamp when available.
+
+\- Agent identities and turn order.
+
+\- Message identifiers, speakers, rounds, turns, and text.
+
+\- Automated analysis outputs and method/version metadata.
+
+\- Human annotations and adjudication status, stored separately or linked by stable message identifiers.
+
+
+
+Mock responses are for software testing only. They must be marked as mock data and excluded from the research evaluation dataset.
+
+
+
+API-generated conversations should be recorded with the actual model and prompt metadata.
+
+
+
+\## 7. Limitations
+
+
+
+The initial dataset is small and generated by an LLM, so it may not represent the diversity of natural student conversations.
+
+
+
+Romanized Bangla spelling is inconsistent, code-mixing varies, and conventional NLP tools may have limited support for this form of language.
+
+
+
+Results should therefore be interpreted as an evaluation on the collected generated dataset, with limitations and failure examples reported transparently.
 
 
 

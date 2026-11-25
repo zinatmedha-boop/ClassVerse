@@ -1,0 +1,87 @@
+
+{
+  "conversation_id": "CV-EXAMPLE-0001",
+  "experiment_id": "EXP-EXAMPLE-0001",
+  "topic": "Exam stress among university students",
+  "language": "banglish",
+  "script": "romanized",
+  "data_source": "illustrative_example_not_research_data",
+  "generation": {
+    "provider": "pending",
+    "model_id": "pending",
+    "prompt_version": "v1",
+    "agent_count": 4,
+    "rounds": 2,
+    "turn_order": [
+      "rafi",
+      "mira",
+      "sami",
+      "nila"
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "rafi",
+      "name": "Rafi",
+      "role": "Studious student"
+    },
+    {
+      "agent_id": "mira",
+      "name": "Mira",
+      "role": "Social student"
+    },
+    {
+      "agent_id": "sami",
+      "name": "Sami",
+      "role": "Humorous student"
+    },
+    {
+      "agent_id": "nila",
+      "name": "Nila",
+      "role": "Creative student"
+    }
+  ],
+  "messages": [
+    {
+      "message_id": 1,
+      "agent_id": "rafi",
+      "agent_name": "Rafi",
+      "round": 1,
+      "turn": 1,
+      "text": "Exam ta onek hard chilo, but somehow pass kore gechi!",
+      "analysis": {
+        "language": {
+          "label": "mixed",
+          "method": null,
+          "method_version": null
+        },
+        "sentiment": {
+          "label": null,
+          "method": null,
+          "method_version": null,
+          "confidence": null
+        },
+        "topic_relevance": {
+          "label": null,
+          "method": null,
+          "method_version": null,
+          "score": null
+        },
+        "repetition": {
+          "label": null,
+          "method": null,
+          "method_version": null,
+          "compared_message_ids": [],
+          "score": null
+        }
+      },
+      "human_annotations": {
+        "annotator_1": null,
+        "annotator_2": null,
+        "adjudicated": null,
+        "status": "not_annotated"
+      }
+    }
+  ],
+  "status": "illustrative_schema_only"
+}
