@@ -1,0 +1,65 @@
+
+{
+  "conversation_id": "CV-0001",
+  "experiment_id": "EXP-0001",
+  "topic": "Exam stress among university students",
+  "language": "banglish",
+  "script": "romanized",
+  "model": {
+    "provider": "openai",
+    "model_id": "pending",
+    "prompt_version": "v1"
+  },
+  "configuration": {
+    "agent_count": 4,
+    "rounds": 2,
+    "max_words_per_message": 100,
+    "turn_order": [
+      "rafi",
+      "mira",
+      "sami",
+      "nila"
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "rafi",
+      "name": "Rafi",
+      "persona": "studious"
+    },
+    {
+      "agent_id": "mira",
+      "name": "Mira",
+      "persona": "social"
+    },
+    {
+      "agent_id": "sami",
+      "name": "Sami",
+      "persona": "humorous"
+    },
+    {
+      "agent_id": "nila",
+      "name": "Nila",
+      "persona": "creative"
+    }
+  ],
+  "messages": [
+    {
+      "message_id": 1,
+      "agent_id": "rafi",
+      "round": 1,
+      "turn": 1,
+      "text": "Guys, amar exam preparation ekhono complete hoy nai.",
+      "analysis": null
+    },
+    {
+      "message_id": 2,
+      "agent_id": "mira",
+      "round": 1,
+      "turn": 2,
+      "text": "Same here! Amra group study korte pari.",
+      "analysis": null
+    }
+  ],
+  "status": "example"
+}
