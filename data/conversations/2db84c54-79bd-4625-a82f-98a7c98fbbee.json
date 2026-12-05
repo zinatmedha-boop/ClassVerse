@@ -1,0 +1,99 @@
+{
+    "conversation_id": "2db84c54-79bd-4625-a82f-98a7c98fbbee",
+    "topic": "Exam stress",
+    "language": "banglish",
+    "script": "romanized",
+    "rounds": 2,
+    "agents": [
+        {
+            "agent_id": "rafi",
+            "name": "Rafi",
+            "role": "Studious student"
+        },
+        {
+            "agent_id": "mira",
+            "name": "Mira",
+            "role": "Social student"
+        },
+        {
+            "agent_id": "sami",
+            "name": "Sami",
+            "role": "Humorous student"
+        },
+        {
+            "agent_id": "nila",
+            "name": "Nila",
+            "role": "Creative student"
+        }
+    ],
+    "messages": [
+        {
+            "message_id": 1,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 1,
+            "turn": 1,
+            "text": "Assalamualaikum bhai/bondi, exam stress niye kotha start kori — ami ekhon porashona niye onek anxious. Amar moto korte paro: ekta realistic study schedule banao, priority diye past papers solve koro, 25–30 min focus + 5–10 min break routine follow koro, r rata-biraate na giye regular sleep maintain koro. Kemon lagse, tumi ra kibhabe cope koro?"
+        },
+        {
+            "message_id": 2,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 1,
+            "turn": 2,
+            "text": "Wa alaikum salam Rafi — khub bhalo tips diyecho, truly helpful. Ami aro korte pari: ekta weekly plan banai jekhane hard topics morning-e r easy review night-e, korte korte korte short walk ba music break diye mood refresh kori, aar friend der sathe group study korle motivation barbe. Chill koro, small wins celebrate koro — tumi akta din e shob perfect hote hobe na."
+        },
+        {
+            "message_id": 3,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 1,
+            "turn": 3,
+            "text": "Waalaikum salam! Ami to bhabi exam holo ekta mini thriller movie — ami hero na hoye villain (procrastination) hoye jai most days. Amar trick: study sprint 40/20 (ami aram korte bhalo pati), subject change kore boredom break koro, aar porashonar shuru-te 10 min “brain warm-up” matha clear kore dey — plus unlimited cha & light snacks mandatory."
+        },
+        {
+            "message_id": 4,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 1,
+            "turn": 4,
+            "text": "Nice topic! Amar trick holo: prottek study session-er age 5-minute brain-dump likhi — ja mathay ghurche seta kaghaze fekhe dile focus beshi hoy. Aar ami \"theme days\" kori — ekdin ekta subject-er deep dive, arekdin light revision + past paper; plus ekta tiny study-kit (sticky notes, highlighter, chai sachet) niye study spot change kore ashle monotony break hoy."
+        },
+        {
+            "message_id": 5,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 2,
+            "turn": 1,
+            "text": "Besh bhalo suggestions sobai—ami ekta combo bole dichi: daily 25/5 Pomodoro diye core study, r week-e ekbar 90-min timed mock test (past paper) diye exam stamina check koro. Break-e short walk + 3-min deep breathing add korle anxiety kome, aar jodi stress beshi hoy tahole university counseling e ekbar giye kotha bolo—better safe than sorry."
+        },
+        {
+            "message_id": 6,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 2,
+            "turn": 2,
+            "text": "Besh bhalo ideas sobai — Rafi, Nila, Sami, thanks! Amar ekta aro suggestion: prottek din er jonno just ekta \"must-do\" task set koro (jeta naileo din bhalo jabe na), oita complete korlei morale onek bare; plus study buddy sathe ekta 15-min evening check-in rekhe progress share koro — kichu bolle pressure kom feel hoy. Raat e phone off kore 7-8 ghonta sleep prioritize koro, aar jodi mone hoy onek beshi pressure, amra bondhura ekta group call kore kotha bolte pari."
+        },
+        {
+            "message_id": 7,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 2,
+            "turn": 3,
+            "text": "Haha, Mira, \"must-do\" idea ta gold — ami to shob somoy bolbo: ekta mini victory dance korte bhulona after finishing that task, 30 second choreography, stress 90% down! Ar jodi kono din panic hoy, short power-nap (20 min), cha + bhai er weird motivational speech, aar amader group call-e dakio — ami comedy relief niye asi, seriousness optional."
+        },
+        {
+            "message_id": 8,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 2,
+            "turn": 4,
+            "text": "Besh bhalo ideas sobai! Ami ekta extra trick boli: “micro-reward jar” rakho — prottek finished task-er pore choto note diye drop koro, weekend-e open kore treat koro; aar exam-er 2 min age ekta quick visualization practice koro — imaginary exam hall dekhe calm hoye jao. Plus ekta simple 4-4-8 breathing routine (4 inhale, 4 hold, 8 exhale) panic komate khub kaj kore."
+        }
+    ],
+    "message_count": 8,
+    "created_at": "2026-12-01T07:55:00.761057+00:00",
+    "status": "completed",
+    "generation_source": "openai"
+}

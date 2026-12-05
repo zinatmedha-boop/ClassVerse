@@ -1,0 +1,99 @@
+{
+    "conversation_id": "3c74abd7-d56e-477a-982f-76b0885a1c97",
+    "topic": "Exam Stress",
+    "language": "banglish",
+    "script": "romanized",
+    "rounds": 2,
+    "agents": [
+        {
+            "agent_id": "rafi",
+            "name": "Rafi",
+            "role": "Studious student"
+        },
+        {
+            "agent_id": "mira",
+            "name": "Mira",
+            "role": "Social student"
+        },
+        {
+            "agent_id": "sami",
+            "name": "Sami",
+            "role": "Humorous student"
+        },
+        {
+            "agent_id": "nila",
+            "name": "Nila",
+            "role": "Creative student"
+        }
+    ],
+    "messages": [
+        {
+            "message_id": 1,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 1,
+            "turn": 1,
+            "text": "Oi everyone, exam time asche—ami already tension-e chilam. Kono tips? Ami usually make study schedule, small breaks and past papers practice kore bhalo feel pai. Ki korcho tumra stress komanor jonno?"
+        },
+        {
+            "message_id": 2,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 1,
+            "turn": 2,
+            "text": "Haan Rafi, same here—exam season always hectic. Ami short focused pomodoro sessions kori, ekta quick walk ba stretching break ney, ar raat e phone off kore 7-8 ghonta gwna try kori — mood onek better hoy. Ar jodi lage, study buddy kore ek sathe discuss korte pari, ekta chai session e tension o kome jay."
+        },
+        {
+            "message_id": 3,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 1,
+            "turn": 3,
+            "text": "Ha Rafi, Mira—ami to exam-e stress komanor jonno prothome bolbo: snacks bhalo rakho, khali pet-e pora mane brain crash! Deep breaths + 5 minute power-dance (jiya na nachei) korle mood fresh hoy, ar ekta “must-do” list banao—tinta important topic e focus kore baki gula postpone. Ar ha, midnight fuel = coffee, but overdo korle porer din er stress double hoy, toh balance korte hobe!"
+        },
+        {
+            "message_id": 4,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 1,
+            "turn": 4,
+            "text": "Nice suggestions sobai! Amar ekta combo trick ase: 25-35 min study pomodoro + 5 min micro-reward (ek cup tea or 2-3 minute doodle), ar ekta light study playlist with instrumental/binaural beats chalale focus onek barbe. Before exam ami 20-min power nap + ekta “one-page cheat-sheet” (important formulas/keywords) prepare kori — confidence boost dey without last-minute panic."
+        },
+        {
+            "message_id": 5,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 2,
+            "turn": 1,
+            "text": "Besh bhalo tips sobai—amio ei combo try korbo: 25-35min pomodoro + micro-reward, raat e phone off kore 7h slaap maintain kora priority. Kaje lagbe: keu study-buddy korte chao? Ekta weekend chai-session + past-paper round kore nite pari — time table diye ami lead nibo."
+        },
+        {
+            "message_id": 6,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 2,
+            "turn": 2,
+            "text": "Perfect Rafi—ami ready! Saturday afternoon cholbe? Ami 3pm-te free, ami chai ar kichu snacks niye asi, ek sathe past-papers + one-page cheat-sheet banabo. Pomodoro timer set kore short breaks maintain korbo—mood o productivity dono bhalo thakbe."
+        },
+        {
+            "message_id": 7,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 2,
+            "turn": 3,
+            "text": "Saturday 3pm perfect—ami aso! Ami extra snacks + ek chhoto speaker niye asi, study playlist ar mandatory 5-minute power-dance breaks amar side theke. Rafi lead korte chao bolecho, tui time-table niye aiso, ami pomodoro timer manage korbo — chai + past-paper marathon ready!"
+        },
+        {
+            "message_id": 8,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 2,
+            "turn": 4,
+            "text": "Besh! Ami Saturday te 2:45pm theke chole asi, kichu printed past-papers niye jabo + sticky notes & highlighters debo—one-page cheat-sheet er template ready kore dibo jate sobai ek sathe fill up korte pare. Ami chhoto portable speaker niye aschi (study playlist shuffle) ar ek corner-e 20-min power-nap spot set korte pari jodi keu rest korte chay. See you guys—chai + snacks diye full energy marathon!"
+        }
+    ],
+    "message_count": 8,
+    "created_at": "2026-12-05T09:44:10.275290+00:00",
+    "status": "completed",
+    "generation_source": "openai"
+}

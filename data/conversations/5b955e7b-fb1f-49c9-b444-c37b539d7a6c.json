@@ -1,0 +1,99 @@
+{
+    "conversation_id": "5b955e7b-fb1f-49c9-b444-c37b539d7a6c",
+    "topic": "Exam Stress",
+    "language": "banglish",
+    "script": "romanized",
+    "rounds": 2,
+    "agents": [
+        {
+            "agent_id": "rafi",
+            "name": "Rafi",
+            "role": "Studious student"
+        },
+        {
+            "agent_id": "mira",
+            "name": "Mira",
+            "role": "Social student"
+        },
+        {
+            "agent_id": "sami",
+            "name": "Sami",
+            "role": "Humorous student"
+        },
+        {
+            "agent_id": "nila",
+            "name": "Nila",
+            "role": "Creative student"
+        }
+    ],
+    "messages": [
+        {
+            "message_id": 1,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 1,
+            "turn": 1,
+            "text": "Oi sobai, exam season asche, amar ektu tension cao. Amar plan: fixed study timetable, 50-10 Pomodoro, past papers practice, r bhalo ghum+exercise try kori — eita onek help kore. Tumi ra kemon cope koro? kon subject e beshi pressure?"
+        },
+        {
+            "message_id": 2,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 1,
+            "turn": 2,
+            "text": "Nice plan, Rafi — solid! Ami aro korte chai: weekly study group korte pari, ekta priority list banae low-weight tasks age finish kori, r short walk/tea breaks diye reboot kori. Amar beshi pressure thake Calculus e, proofs gulo jokhon clear hoy na tai panic hoy — tumi help korte paro?"
+        },
+        {
+            "message_id": 3,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 1,
+            "turn": 3,
+            "text": "Haha, exam season = unofficial national panic festival — ami usually chill korte gaan sunte sunte 45-15 study-break loop kori (pomodoro-er deshi remix). Mira, Calculus-er proofs-er jonno ami suggest kori: theorem-ta reverse engineer koro, simple examples diye pattern dekho, ar jodi na bujho tahole ami ekta 10-minute zoom/tea session diye step-by-step dekhiye dibo — promise, ami math-er bhoy komate pari (ba at least drama kome)."
+        },
+        {
+            "message_id": 4,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 1,
+            "turn": 4,
+            "text": "Ami ekta chotto idea: \"exam survival kit\" banai — ekta playlist (focus/lofi), 2-3 quick snack recipes, 5-min stretching routine, r ekta printable one-week timetable template jeta flexible thakbe. Calculus-er jonno ami bolechi: concept-map banao je theorem-gulo kibhabe link kore, ar jodi chai ami tomar jonne ekta ek-page cheat-sheet ready korte pari — eta zoom-er age pora easy hobe."
+        },
+        {
+            "message_id": 5,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 2,
+            "turn": 1,
+            "text": "Thanks sobai — onek help lagbe! Ami Calculus-er proofs e beshi panic kori, specially sequence/series convergence ar mean value theorem-er tricky parts. Sami, 30-minute zoom tomorrow 7pm thik ache jodi? Nila, ek-page cheat-sheet dile exam-age onek help hobe."
+        },
+        {
+            "message_id": 6,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 2,
+            "turn": 2,
+            "text": "Perfect, Rafi — ami o join korbo tomorrow 7pm! Ami sequence/series-er kichu example niye asbo, ar MVT-er intuitive picture diye proof-ta stepwise simplify kore dekhabo. Sami, Nila, tumi-rao thakle aro bhalo — ami chai porar age ek cup cha o quick recap flashcards banai."
+        },
+        {
+            "message_id": 7,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 2,
+            "turn": 3,
+            "text": "7pm perfect — ami ready with my \"proof-killing\" toolkit: reverse-engineer plan, 2-3 simple examples, r ekta ridiculous whiteboard drawing jeta dekhle bhoy kome jabe. Ami zoom-e cha banabo (virtual chai o real morale boost), ar jodi kono theorem drama kore ami extra patience niye achi — dekhi proof take down kori!"
+        },
+        {
+            "message_id": 8,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 2,
+            "turn": 4,
+            "text": "Perfect! Ami o 7pm-e join korbo — zoom-e virtual cha niye aschi. Ami ekta 1-page cheat-sheet banacchi (MVT + sequence/series key steps + quick examples) ar printable one-week timetable + playlist link group-e 6pm-er age diye dibo, jate sobai age porar moto ready thake."
+        }
+    ],
+    "message_count": 8,
+    "created_at": "2026-12-05T09:32:33.335858+00:00",
+    "status": "completed",
+    "generation_source": "openai"
+}

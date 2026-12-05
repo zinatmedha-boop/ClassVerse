@@ -1,0 +1,99 @@
+{
+    "conversation_id": "c5e9f96c-7ce9-4411-b821-af70da4ab398",
+    "topic": "Exam Stress",
+    "language": "banglish",
+    "script": "romanized",
+    "rounds": 2,
+    "agents": [
+        {
+            "agent_id": "rafi",
+            "name": "Rafi",
+            "role": "Studious student"
+        },
+        {
+            "agent_id": "mira",
+            "name": "Mira",
+            "role": "Social student"
+        },
+        {
+            "agent_id": "sami",
+            "name": "Sami",
+            "role": "Humorous student"
+        },
+        {
+            "agent_id": "nila",
+            "name": "Nila",
+            "role": "Creative student"
+        }
+    ],
+    "messages": [
+        {
+            "message_id": 1,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 1,
+            "turn": 1,
+            "text": "Arre, exam stress niye jeta best: plan and routine. Ekta realistic study timetable banawo, priority diye tough subjects age poro, 50-10 rule follow koro (50 min porashona, 10 min break), ar enough sleep nieo — cramming kom help kore. Kono specific subject niye stress thakle bolo, ekta study plan baneye dibo."
+        },
+        {
+            "message_id": 2,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 1,
+            "turn": 2,
+            "text": "True, timetable ta khub help kore — aro kichu add korte paro: short walk ba stretching korle brain refresh hoy, deep breathing korte paro exam-er age anxiety komanor jonno. Ami jodi chai, ekta weekend group study session or mock test arrange korte pari — bole dao konta convenient."
+        },
+        {
+            "message_id": 3,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 1,
+            "turn": 3,
+            "text": "Ha, plan bhalo, kintu ami bole dibo ekta extra rule: treat yo self — micro-rewards lagbe porashonar por (1 biscuit = 10 min extra concentration). Also phone-ke ekta \"do not disturb\" tombola box-e bondho koro, ar mock test er por ami samosa+cha niye ashbo — motivation guaranteed (or at least oily!)."
+        },
+        {
+            "message_id": 4,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 1,
+            "turn": 4,
+            "text": "Besh bhalo ideas shobai — aro ekta add kori: \"brain dump\" korar habit rakho raat-e, mone ja ache shob ekta paper-e likhe dile porashona shuru korar stress kombe. Study playlists (lo-fi ba bina lyrics) use koro, aar accountability partner rekhe weekly mini-goals set koro — fail hole small fun dare rakhte paro (like one funny TikTok from loser!)."
+        },
+        {
+            "message_id": 5,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 2,
+            "turn": 1,
+            "text": "Nice ideas sobai — ami suggest korbo weekend mock test ta Sunday 4pm rakhi, 2-hour slot with 50-10 breaks and immediate 20-min brain-dump+review sesh. Ami ekta Google Sheet baneye dibo jekhane sign-up, subject-wise topics, ar reward list (healthy snacks option o thakbe) rakhbo — ke interested comment koren, ami test question banaite pari."
+        },
+        {
+            "message_id": 6,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 2,
+            "turn": 2,
+            "text": "Perfect, Sunday 4pm amar o thik ache — count me in! Ami mock-er jonno ekta lo-fi playlist banae niye ashi, ar healthy snacks + garam cha arrange korte pari. Rafi, sheet-e amar naam add kore dio — ami session-er pore quick summary notes ready rakhbo jate review shohoje hoy."
+        },
+        {
+            "message_id": 7,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 2,
+            "turn": 3,
+            "text": "Count me in for Sunday 4pm — ami timer + samosa+cha niye ashbo (motivation level: 100%). Rafi, sheet-e amar naam add kore dio, ar ekta extra rule: winner pabe ekta bonus samosa, loser-er korte hobe ekta goofy victory dance on camera — fair?"
+        },
+        {
+            "message_id": 8,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 2,
+            "turn": 4,
+            "text": "Besh bhalo! Ami ekta one-page \"cheat-sheet\" template banae dichi — key formulas, quick mnemonics, ar exam-day checklist (pens, calculator, water) jeta Sunday mock-er age print kore nile helpful hobe. Ar pre-test ektu calm thakar jonno 3-3-3 breathing + 2-min visualization bolo — ami sticky notes niye ashbo jate sob brain-dump tidy hoy."
+        }
+    ],
+    "message_count": 8,
+    "created_at": "2026-12-05T09:49:33.799698+00:00",
+    "status": "completed",
+    "generation_source": "openai"
+}

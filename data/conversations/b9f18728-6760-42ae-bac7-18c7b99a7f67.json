@@ -1,0 +1,99 @@
+{
+    "conversation_id": "b9f18728-6760-42ae-bac7-18c7b99a7f67",
+    "topic": "Exam stress",
+    "language": "banglish",
+    "script": "romanized",
+    "rounds": 2,
+    "agents": [
+        {
+            "agent_id": "rafi",
+            "name": "Rafi",
+            "role": "Studious student"
+        },
+        {
+            "agent_id": "mira",
+            "name": "Mira",
+            "role": "Social student"
+        },
+        {
+            "agent_id": "sami",
+            "name": "Sami",
+            "role": "Humorous student"
+        },
+        {
+            "agent_id": "nila",
+            "name": "Nila",
+            "role": "Creative student"
+        }
+    ],
+    "messages": [
+        {
+            "message_id": 1,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 1,
+            "turn": 1,
+            "text": "Exam er age syllabus ta properly divide kora dorkar. Nahole last moment e onek pressure hoy."
+        },
+        {
+            "message_id": 2,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 1,
+            "turn": 2,
+            "text": "Exactly! But eto pressure nile abar mental health er upor effect pore. Majhe majhe break o dorkar."
+        },
+        {
+            "message_id": 3,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 1,
+            "turn": 3,
+            "text": "Study plan banai, tarpor plan dekhei amar stress shuru hoye jay! 😂"
+        },
+        {
+            "message_id": 4,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 1,
+            "turn": 4,
+            "text": "What if amra small study groups banai? Everyone ekta topic explain korbe. It could make revision easier."
+        },
+        {
+            "message_id": 5,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 2,
+            "turn": 1,
+            "text": "Amar mone hoy daily kichu time revise korle exam er stress onek kome jabe."
+        },
+        {
+            "message_id": 6,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 2,
+            "turn": 2,
+            "text": "Amra chaile ekshathe study session korte pari. Tahole motivation tao thakbe."
+        },
+        {
+            "message_id": 7,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 2,
+            "turn": 3,
+            "text": "Break er kotha bolcho? Amar break usually study session er cheye longer hoy. 😂"
+        },
+        {
+            "message_id": 8,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 2,
+            "turn": 4,
+            "text": "Amra ekta shared checklist o maintain korte pari, so ke kon topic cover korlo seta track kora jabe."
+        }
+    ],
+    "message_count": 8,
+    "created_at": "2026-11-29T08:29:32.401953+00:00",
+    "status": "completed",
+    "generation_source": "mock"
+}

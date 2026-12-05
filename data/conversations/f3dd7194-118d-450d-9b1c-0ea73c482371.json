@@ -1,0 +1,99 @@
+{
+    "conversation_id": "f3dd7194-118d-450d-9b1c-0ea73c482371",
+    "topic": "Exam Stress",
+    "language": "banglish",
+    "script": "romanized",
+    "rounds": 2,
+    "agents": [
+        {
+            "agent_id": "rafi",
+            "name": "Rafi",
+            "role": "Studious student"
+        },
+        {
+            "agent_id": "mira",
+            "name": "Mira",
+            "role": "Social student"
+        },
+        {
+            "agent_id": "sami",
+            "name": "Sami",
+            "role": "Humorous student"
+        },
+        {
+            "agent_id": "nila",
+            "name": "Nila",
+            "role": "Creative student"
+        }
+    ],
+    "messages": [
+        {
+            "message_id": 1,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 1,
+            "turn": 1,
+            "text": "Assalamu alaikum shobai — exam season as usual para-te tension onek! Ami bolbo study schedule banateo lagbe, short pomodoro sessions (25-30 min study, 5 min break) khub effective; plus weekly revision notes and pastpapers practice korte thako. Stress komanor jonno enough sleep, light exercise, and ek cup cha/coffee ar friends-er sathe short break important — keu kibhabe cope korche?"
+        },
+        {
+            "message_id": 2,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 1,
+            "turn": 2,
+            "text": "Walekum salam Rafi! Same here, ami o pomodoro use kori — kintu ami korte korte 10-15 min walk ba stretch add kori ja matha clear kore. Weekend-e ekta quick group-study session rakhchi jate doubt clear hoye jay, ar raat-e phone ondo kore 7-8 ghonta sleep try kori — sob ekoi sathe manage kora tough, but small routines onek help kore."
+        },
+        {
+            "message_id": 3,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 1,
+            "turn": 3,
+            "text": "Wa alaikum salam! Ami to last-minute crammer — but try kori morning golden hour e hardest subject, raat-e 30 min revision before sleep (brain ke cheat kore info stick korte pari). Pomodoro + chai + bhai/bon-er mini-motivational roast sesh boro help — aar stress komanor jonno occasional Netflix 30-min guilt-free break must!"
+        },
+        {
+            "message_id": 4,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 1,
+            "turn": 4,
+            "text": "Wa alaikum salam shobai! Ami ekta mini-hack use kori — 3-2-1 breathing before each pomodoro (3 deep breaths, 2 shoulder rolls, 1 sip water) plus ekta \"study playlist\" with binaural beats for focus; ar 2-3 healthy snacks (banana, peanut) ready rakhe energy steady thake. Weekend-e ami ekta fun reward list banai (1 chapter = 10 min TikTok ba 15 min painting) jeta motivation onek baray."
+        },
+        {
+            "message_id": 5,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 2,
+            "turn": 1,
+            "text": "Wa alaikum salam! Shundor tips sobai — ami aro ekta add kori: weekly timetable-e specific past-paper slots and professor office-hour slot rakhle syllabus coverage sure hoy, ar phone-blocker app (Forest ba Focus Mode) set kore study session distraction free rakha valo. Ar ha, exam-er ager 48 ghonta-te heavy cramming avoid kore light review + full rest prioritize koro — brain better perform kore jodi sleep thik thake."
+        },
+        {
+            "message_id": 6,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 2,
+            "turn": 2,
+            "text": "Wa alaikum salam shobai — awesome ideas! Ekta add kori: jodi kono topic onek stress kore, senior ba teacher-er sathe 15-min quick one-on-one request korte paro — tara short tricks ba marking pattern bole dey jeta time save kore. Ar jara onek anxious feel kore, uni counselling centre te ekbar giye bolte pare — sometimes just bollei halka hoye jay."
+        },
+        {
+            "message_id": 7,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 2,
+            "turn": 3,
+            "text": "Wa alaikum salam shobai! Ekta chotto tip—exam-er din-er age 20-min power nap try koro, brain refresh hoy and recall better hoy (ami bolchi, nap = secret study cheat code). Ar ekta fun rule rakhte paro: je sobai highest score pabe taar jonno ekta biryani treat—motivational and tasty, dono!"
+        },
+        {
+            "message_id": 8,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 2,
+            "turn": 4,
+            "text": "Wa alaikum salam! Ar ekta chotto hack: exam-er ager 10 min e ekta \"mind-dump\" koro — sob important formula/keywords ekta page-e likhe rakho, exam shuru hole prothome oi page ta dekhe nao; eta panic komay and recall boost kore. Aar practice-wise ekta timed mini-mock (same duration, same silence) korle real-exam vibe tame hoy and time management beshi steady hoy."
+        }
+    ],
+    "message_count": 8,
+    "created_at": "2026-12-05T09:58:49.630615+00:00",
+    "status": "completed",
+    "generation_source": "openai"
+}

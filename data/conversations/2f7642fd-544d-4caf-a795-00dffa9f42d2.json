@@ -1,0 +1,67 @@
+{
+    "conversation_id": "2f7642fd-544d-4caf-a795-00dffa9f42d2",
+    "topic": "Exam stress",
+    "language": "banglish",
+    "script": "romanized",
+    "rounds": 1,
+    "agents": [
+        {
+            "agent_id": "rafi",
+            "name": "Rafi",
+            "role": "Studious student"
+        },
+        {
+            "agent_id": "mira",
+            "name": "Mira",
+            "role": "Social student"
+        },
+        {
+            "agent_id": "sami",
+            "name": "Sami",
+            "role": "Humorous student"
+        },
+        {
+            "agent_id": "nila",
+            "name": "Nila",
+            "role": "Creative student"
+        }
+    ],
+    "messages": [
+        {
+            "message_id": 1,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 1,
+            "turn": 1,
+            "text": "Ami to ekhon theke porikkar jonno proper plan banacchi — weekly schedule, daily goals, ar ekta revision timetable. Stress komate pomodoro use kori, 25 min por break, r rat e 7-8 ghonta ghum mandatory — brain recharge dorkar. Keu past papers or short notes share korte chaile bolo, group study ek-din korte pari."
+        },
+        {
+            "message_id": 2,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 1,
+            "turn": 2,
+            "text": "Besh bhalo plan Rafi, structure thakle stress onek kome. Ami past papers ar short notes share korte pari — Google Drive e upload korbo, group study ekdin set kore niye nao, chai ami-o join korbo. Ar din e choto walk ba stretching add korle onek valo feel korbe."
+        },
+        {
+            "message_id": 3,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 1,
+            "turn": 3,
+            "text": "Nice plan Rafi! Ami-o join korbo group study te — ami mostly Q&A diye stress komai, aar chai-snacks diye morale boost. Mira, upload korle ami notes dekhe ekta summary banai, ar pomodoro time e ami timer bajale shobai obedient hoye jai (hopefully)."
+        },
+        {
+            "message_id": 4,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 1,
+            "turn": 4,
+            "text": "Bujhi—ekhane teamwork khub helpful hobe. Ami Google Drive e folder organize kore dichi + ekta shared flashcard set (Anki/Quizlet) banate pari jeta short Q/A r important formula gula te focus korbe. Ar group study te ami ekta \"mock quiz\" session r 10-min mindfulness breathing break add korte pari — eta stress komate khub help kore."
+        }
+    ],
+    "message_count": 4,
+    "created_at": "2026-11-29T21:55:05.644458+00:00",
+    "status": "completed",
+    "generation_source": "openai"
+}

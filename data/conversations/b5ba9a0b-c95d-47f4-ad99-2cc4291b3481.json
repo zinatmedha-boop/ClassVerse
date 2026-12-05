@@ -1,0 +1,99 @@
+{
+    "conversation_id": "b5ba9a0b-c95d-47f4-ad99-2cc4291b3481",
+    "topic": "Exam Stress",
+    "language": "banglish",
+    "script": "romanized",
+    "rounds": 2,
+    "agents": [
+        {
+            "agent_id": "rafi",
+            "name": "Rafi",
+            "role": "Studious student"
+        },
+        {
+            "agent_id": "mira",
+            "name": "Mira",
+            "role": "Social student"
+        },
+        {
+            "agent_id": "sami",
+            "name": "Sami",
+            "role": "Humorous student"
+        },
+        {
+            "agent_id": "nila",
+            "name": "Nila",
+            "role": "Creative student"
+        }
+    ],
+    "messages": [
+        {
+            "message_id": 1,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 1,
+            "turn": 1,
+            "text": "Guys, exam season asche ar ami already khub tension-e—kemon korte hoy time manage, revision korte parina sometimes. Suggest kori ekta realistic timetable banao, past papers diye practice dao, ar 50-10 pomodoro diye korte paro; raat-er pora kom kore enough sleep nite bhulbe na."
+        },
+        {
+            "message_id": 2,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 1,
+            "turn": 2,
+            "text": "Aro ekta idea: subject gula priority onujayi divide koro — konta high-weightage oi gula agey niye nao, small daily goals set koro jate overwhelm kom lage. Study buddy ba group korte paro jate difficult topics explain kora jay, ar rest/short walks include koro — brain refresh hoy. Jei din khub low feel korbe, just chill kore ekta light routine follow koro, ami ache support-er jonno!"
+        },
+        {
+            "message_id": 3,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 1,
+            "turn": 3,
+            "text": "Hahaha, shob kotha bhalo bolcho dekhi ami ekta cheat-sheet diye dicchi: 1) 50-10 bhalo, kintu pomodoro-er shomoy phone onek risky — \"Do Not Disturb\" or airplane mode on kore dao; 2) raat-e 30 min light revision koro, memory bhalo thake; 3) ekta emergency snack box ready rekho (chocolate + banana = brain fuel). Ar ha, stress beshi hole ek cup cha and 10 min gaane nacho—academic therapy, guaranteed!"
+        },
+        {
+            "message_id": 4,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 1,
+            "turn": 4,
+            "text": "Ami ekta trick use kori: week-e ekta “theme day” dao — maan dao Monday math, Tuesday theory—tai brain ekta subject mood-e thake, multitasking kom hoy. Ar study-er por teach-back korte paro (bondhu-ke topic explain koro) + mind-maps banale revision fast hoy. Emotions overload hole 5-min breathing or short walk niyo, tarpor ekta tiny reward (chai or chocolate) diye wapas pora shuru koro."
+        },
+        {
+            "message_id": 5,
+            "agent_id": "rafi",
+            "agent_name": "Rafi",
+            "round": 2,
+            "turn": 1,
+            "text": "Good ideas sobai—ami ekta plan try korbo: week-e theme-day + daily 3 pomodoro blocks per subject (50-10 modify kore 45-10) and raat-e last 30 min light revision. Ar ekta extra: weekend-e ekta 2-hour past-paper simulation korbo, full exam-like conditions (phone off, timer)—eta confidence barabe."
+        },
+        {
+            "message_id": 6,
+            "agent_id": "mira",
+            "agent_name": "Mira",
+            "round": 2,
+            "turn": 2,
+            "text": "Wah, Rafi plan ta khub doable mone hocche—theme-day + timed simulation confidence barbe for sure. Just ensure sleep and small breaks maintain koro, naile burnout hobe; jodi chaao ami weekend simulation-e join korte pari so we can quiz each other. Bhalo kore rest nao and steady progress-e focus koro, ami ekhane ache cheer korte!"
+        },
+        {
+            "message_id": 7,
+            "agent_id": "sami",
+            "agent_name": "Sami",
+            "round": 2,
+            "turn": 3,
+            "text": "Nice plan Rafi — ami tomar “official proctor” hobo weekend-e, kintu rule: phone dekleo ami 1-minute plank challenge dibo (joking… maybe). Ami quiz baneye niye ashbo, plus amar emergency snack-box (chocolate+banana) dibo as reward — jeno motivation high thake. Chill koro, steady pora, ami rokom cheerleader+snack-supplier!"
+        },
+        {
+            "message_id": 8,
+            "agent_id": "nila",
+            "agent_name": "Nila",
+            "round": 2,
+            "turn": 4,
+            "text": "Sounds perfect—ami weekend simulation-er jonno 10-question rapid-fire quiz cards banabo, aar ekta shared Google Sheet-e common mistakes note korbo jate porer week-e focus korte pari. Simulation sesh-e short 15-min debrief r ekta mini celebration (chai + chocolate) rakhi—stress kome confidence barbe!"
+        }
+    ],
+    "message_count": 8,
+    "created_at": "2026-12-04T14:39:51.351108+00:00",
+    "status": "completed",
+    "generation_source": "openai"
+}
